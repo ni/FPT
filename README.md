@@ -89,4 +89,12 @@ This Repo includes examples of Measurement Plugin listed below that use the same
 8. Make sure power sequencing file is valid and it is recommended to start with a lower RF power. 
 9. Once verified, click RUN to start the measurement.
 
+### Example of Running Plugins
 
+Below is an example of a successfully configured and run compression measurement via InstrumentStudio: 
+![IS Compression](./img/FPT_CompressionTX_PoutVsPin.png)
+
+Other examples can be seen in the img directory.
+
+Also, with any configured measurement plugin its settings can be copied using the small icon buttons next to the "Run" button, which are JSON strings, and pasted into TestStand for a rapid path to automation of many iterations of these plugins. An example of that is shown below:
+![TS Example](./img/TestStand%20TX%20Sequence.png)
