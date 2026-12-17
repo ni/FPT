@@ -96,5 +96,5 @@ Below is an example of a successfully configured and run compression measurement
 
 Other examples can be seen in the img directory.
 
-Also, with any configured measurement plugin it's settings can be copied using the small icon buttons next to the "Run" button, which are JSON strings, and pasted into TestStand for a rapid path to automation of many iterations of these plugins. An example of that is shown below:
+Also, with any configured measurement plugin its settings can be copied using the small icon buttons next to the "Run" button, which are JSON strings, and pasted into TestStand for a rapid path to automation of many iterations of these plugins. An example of that is shown below:
 ![TS Example](./img/TestStand%20TX%20Sequence.png)
